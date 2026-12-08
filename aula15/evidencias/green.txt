@@ -1,0 +1,14 @@
+test_antes_de_cem (test_descontos.TestDescontos.test_antes_de_cem) ... ok
+test_antes_de_quinhentos (test_descontos.TestDescontos.test_antes_de_quinhentos) ... ok
+test_cem (test_descontos.TestDescontos.test_cem) ... ok
+test_depois_de_cem (test_descontos.TestDescontos.test_depois_de_cem) ... ok
+test_depois_de_quinhentos (test_descontos.TestDescontos.test_depois_de_quinhentos) ... ok
+test_meio_centavo (test_descontos.TestDescontos.test_meio_centavo) ... ok
+test_negativo (test_descontos.TestDescontos.test_negativo) ... ok
+test_quinhentos (test_descontos.TestDescontos.test_quinhentos) ... ok
+test_zero (test_descontos.TestDescontos.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK

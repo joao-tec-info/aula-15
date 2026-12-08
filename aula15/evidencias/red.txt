@@ -1,0 +1,87 @@
+test_antes_de_cem (test_descontos.TestDescontos.test_antes_de_cem) ... FAIL
+test_antes_de_quinhentos (test_descontos.TestDescontos.test_antes_de_quinhentos) ... FAIL
+test_cem (test_descontos.TestDescontos.test_cem) ... FAIL
+test_depois_de_cem (test_descontos.TestDescontos.test_depois_de_cem) ... FAIL
+test_depois_de_quinhentos (test_descontos.TestDescontos.test_depois_de_quinhentos) ... FAIL
+test_meio_centavo (test_descontos.TestDescontos.test_meio_centavo) ... FAIL
+test_negativo (test_descontos.TestDescontos.test_negativo) ... FAIL
+test_quinhentos (test_descontos.TestDescontos.test_quinhentos) ... FAIL
+test_zero (test_descontos.TestDescontos.test_zero) ... FAIL
+
+======================================================================
+FAIL: test_antes_de_cem (test_descontos.TestDescontos.test_antes_de_cem)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/18a0d31832b3/aula15/test_descontos.py", line 16, in test_antes_de_cem
+    self.assertEqual(calcular_total(99.99), Decimal("99.99"))
+AssertionError: None != Decimal('99.99')
+
+======================================================================
+FAIL: test_antes_de_quinhentos (test_descontos.TestDescontos.test_antes_de_quinhentos)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/18a0d31832b3/aula15/test_descontos.py", line 25, in test_antes_de_quinhentos
+    self.assertEqual(calcular_total(499.99), Decimal("449.99"))
+AssertionError: None != Decimal('449.99')
+
+======================================================================
+FAIL: test_cem (test_descontos.TestDescontos.test_cem)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/18a0d31832b3/aula15/test_descontos.py", line 19, in test_cem
+    self.assertEqual(calcular_total(100), Decimal("90.00"))
+AssertionError: None != Decimal('90.00')
+
+======================================================================
+FAIL: test_depois_de_cem (test_descontos.TestDescontos.test_depois_de_cem)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/18a0d31832b3/aula15/test_descontos.py", line 22, in test_depois_de_cem
+    self.assertEqual(calcular_total(100.01), Decimal("90.01"))
+AssertionError: None != Decimal('90.01')
+
+======================================================================
+FAIL: test_depois_de_quinhentos (test_descontos.TestDescontos.test_depois_de_quinhentos)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/18a0d31832b3/aula15/test_descontos.py", line 31, in test_depois_de_quinhentos
+    self.assertEqual(calcular_total(500.01), Decimal("400.01"))
+AssertionError: None != Decimal('400.01')
+
+======================================================================
+FAIL: test_meio_centavo (test_descontos.TestDescontos.test_meio_centavo)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/18a0d31832b3/aula15/test_descontos.py", line 34, in test_meio_centavo
+    self.assertEqual(calcular_total(Decimal("100.05")), Decimal("90.05"))
+AssertionError: None != Decimal('90.05')
+
+======================================================================
+FAIL: test_negativo (test_descontos.TestDescontos.test_negativo)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/18a0d31832b3/aula15/test_descontos.py", line 9, in test_negativo
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_quinhentos (test_descontos.TestDescontos.test_quinhentos)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/18a0d31832b3/aula15/test_descontos.py", line 28, in test_quinhentos
+    self.assertEqual(calcular_total(500), Decimal("400.00"))
+AssertionError: None != Decimal('400.00')
+
+======================================================================
+FAIL: test_zero (test_descontos.TestDescontos.test_zero)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/18a0d31832b3/aula15/test_descontos.py", line 13, in test_zero
+    self.assertEqual(calcular_total(0), Decimal("0.00"))
+AssertionError: None != Decimal('0.00')
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+FAILED (failures=9)
